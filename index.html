@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sportify Calendar — Política de Privacidad y Términos de Uso</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #1976D2;
+            --primary-dark: #1256A0;
+            --accent: #43A047;
+            --navy: #0F172A;
+            --text: #1E293B;
+            --text-muted: #64748B;
+            --bg: #F1F5F9;
+            --card: #FFFFFF;
+            --border: #E2E8F0;
+            --radius: 16px;
+            --shadow: 0 4px 24px rgba(15, 23, 42, .07);
+            --shadow-lg: 0 12px 48px rgba(15, 23, 42, .13);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+        }
+
+        /* ── Hero Header ─────────────────────────────── */
+        .site-hero {
+            background: linear-gradient(135deg, #0D47A1 0%, #1565C0 50%, #1976D2 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 28px 0 22px;
+        }
+
+        .site-hero::before {
+            content: '';
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 420px;
+            height: 420px;
+            background: radial-gradient(circle, rgba(25, 118, 210, .35) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .site-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 320px;
+            height: 320px;
+            background: radial-gradient(circle, rgba(67, 160, 71, .28) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-logo-wrap {
+            background: rgba(255, 255, 255, .95);
+            border-radius: 12px;
+            padding: 8px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .hero-logo-img {
+            height: 40px;
+            width: auto;
+            display: block;
+        }
+
+        .hero-divider {
+            width: 1px;
+            height: 36px;
+            background: rgba(255, 255, 255, .22);
+            margin: 0 16px;
+            flex-shrink: 0;
+        }
+
+        .hero-app-name {
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: -.5px;
+            line-height: 1.1;
+        }
+
+        .hero-subtitle {
+            font-size: .9rem;
+            color: rgba(255, 255, 255, .65);
+            font-weight: 400;
+            margin-top: 3px;
+        }
+
+        .hero-badges {
+            display: flex;
+            gap: 6px;
+            margin-top: 12px;
+            flex-wrap: wrap;
+        }
+
+        .hero-badge {
+            background: rgba(255, 255, 255, .1);
+            border: 1px solid rgba(255, 255, 255, .18);
+            color: rgba(255, 255, 255, .85);
+            font-size: .76rem;
+            font-weight: 500;
+            padding: 5px 14px;
+            border-radius: 100px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        /* ── Sticky Nav ──────────────────────────────── */
+        .site-nav {
+            background: rgba(255, 255, 255, .97);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 300;
+            box-shadow: 0 2px 12px rgba(15, 23, 42, .06);
+        }
+
+        .site-nav .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 10px 24px;
+            flex-wrap: wrap;
+        }
+
+        .site-nav a {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: .875rem;
+            padding: 7px 16px;
+            border-radius: 8px;
+            transition: all .2s;
+        }
+
+        .site-nav a:hover {
+            background: #E3F2FD;
+            color: var(--primary);
+        }
+
+        /* ── Content wrapper ─────────────────────────── */
+        .content-wrap {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 48px 20px 80px;
+        }
+
+        /* ── Policy section cards ────────────────────── */
+        .policy-section {
+            background: var(--card);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            padding: 44px 48px;
+            margin-bottom: 28px;
+            box-shadow: var(--shadow);
+            transition: box-shadow .3s;
+        }
+
+        .policy-section:hover {
+            box-shadow: var(--shadow-lg);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding-bottom: 20px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .section-icon.privacy {
+            background: #E3F2FD;
+            color: var(--primary);
+        }
+
+        .section-icon.terms {
+            background: #F0FDF4;
+            color: #16A34A;
+        }
+
+        .section-icon.deletion {
+            background: #FFF1F2;
+            color: #E11D48;
+        }
+
+        .section-icon.contact {
+            background: #FFF7ED;
+            color: #EA580C;
+        }
+
+        .section-header h2 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin: 0 0 2px;
+        }
+
+        .section-date {
+            font-size: .77rem;
+            color: var(--text-muted);
+            font-weight: 400;
+            margin: 0;
+        }
+
+        h3 {
+            font-size: .96rem;
+            font-weight: 700;
+            color: var(--text);
+            margin: 28px 0 8px;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+        }
+
+        h3::before {
+            content: '';
+            display: inline-block;
+            width: 3px;
+            height: 15px;
+            background: linear-gradient(to bottom, var(--primary), var(--accent));
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        p {
+            margin-bottom: 12px;
+            color: #475569;
+        }
+
+        ul,
+        ol {
+            padding-left: 22px;
+            margin-bottom: 12px;
+        }
+
+        li {
+            margin-bottom: 6px;
+            color: #475569;
+        }
+
+        code {
+            background: #F1F5F9;
+            color: var(--primary);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: .85em;
+        }
+
+        /* ── Notice box ──────────────────────────────── */
+        .notice {
+            background: linear-gradient(135deg, #E3F2FD, #E8F5E9);
+            border: 1px solid #90CAF9;
+            border-left: 4px solid var(--primary);
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin: 4px 0 20px;
+            font-size: .9rem;
+            color: #1256A0;
+        }
+
+        .notice strong {
+            color: #0D47A1;
+        }
+
+        /* ── Third-party table ───────────────────────── */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: .875rem;
+        }
+
+        thead th {
+            background: #F8FAFC;
+            color: var(--navy);
+            font-weight: 700;
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 2px solid var(--border);
+            font-size: .78rem;
+            text-transform: uppercase;
+            letter-spacing: .05em;
+        }
+
+        tbody td {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+            color: #475569;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        tbody tr:hover td {
+            background: #F8FAFC;
+        }
+
+        tbody td a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        tbody td a:hover {
+            text-decoration: underline;
+        }
+
+        /* ── Contact grid ────────────────────────────── */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 20px;
+        }
+
+        .contact-item {
+            background: #F8FAFC;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 16px 18px;
+        }
+
+        .contact-item .label {
+            font-size: .7rem;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            color: var(--text-muted);
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .contact-item .value {
+            font-weight: 600;
+            color: var(--text);
+            font-size: .92rem;
+        }
+
+        .contact-item .value a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .contact-item.full {
+            grid-column: 1 / -1;
+        }
+
+        /* ── Footer ──────────────────────────────────── */
+        footer {
+            background: var(--navy);
+            color: rgba(255, 255, 255, .55);
+            padding: 40px 24px 32px;
+            text-align: center;
+            font-size: .82rem;
+        }
+
+        .footer-logo {
+            height: 44px;
+            width: auto;
+            margin-bottom: 14px;
+            opacity: .65;
+            filter: brightness(0) invert(1);
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        footer strong {
+            color: rgba(255, 255, 255, .82);
+        }
+
+        .footer-links {
+            margin-top: 16px;
+            display: flex;
+            gap: 4px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, .45);
+            text-decoration: none;
+            padding: 4px 12px;
+            border-radius: 6px;
+            transition: all .2s;
+            font-size: .8rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .footer-links a:hover {
+            background: rgba(255, 255, 255, .08);
+            color: rgba(255, 255, 255, .85);
+        }
+
+        /* ── Responsive ──────────────────────────────── */
+        @media (max-width: 768px) {
+            .policy-section {
+                padding: 28px 22px;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-app-name {
+                font-size: 1.5rem;
+            }
+
+            .hero-divider {
+                height: 36px;
+                margin: 0 14px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-logo-img {
+                height: 30px;
+            }
+
+            .site-hero {
+                padding: 36px 16px 30px;
+            }
+
+            .hero-app-name {
+                font-size: 1.3rem;
+            }
+        }
+
+        /* ── Language toggle ─────────────────────────── */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            flex-wrap: wrap;
+        }
+
+        .lang-toggle {
+            display: flex;
+            gap: 4px;
+            flex-shrink: 0;
+        }
+
+        .lang-btn {
+            padding: 5px 14px;
+            border-radius: 7px;
+            border: 1.5px solid var(--border);
+            background: transparent;
+            color: var(--text-muted);
+            font-size: .78rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all .2s;
+            font-family: inherit;
+            letter-spacing: .06em;
+            line-height: 1;
+        }
+
+        .lang-btn.active,
+        .lang-btn:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: #fff;
+        }
+
+        /* ── Language sections ───────────────────────── */
+        .lang-section {
+            display: none;
+        }
+
+        .lang-section.visible {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ── Hero Header ──────────────────────────────────── -->
+    <header class="site-hero">
+        <div class="container">
+            <div class="d-flex align-items-center">
+                <div class="hero-logo-wrap">
+                    <img src="LogoEmpresa.png" alt="Business Productivity Labs" class="hero-logo-img">
+                </div>
+                <div class="hero-divider"></div>
+                <div>
+                    <div class="hero-app-name">Sportify Calendar</div>
+                    <div class="hero-subtitle">Política de Privacidad &amp; Términos y Condiciones</div>
+                </div>
+            </div>
+            <div class="hero-badges">
+                <span class="hero-badge"><i class="bi bi-shield-lock-fill"></i> Privacidad</span>
+                <span class="hero-badge"><i class="bi bi-file-earmark-text-fill"></i> Términos</span>
+                <span class="hero-badge"><i class="bi bi-trash3-fill"></i> Eliminación de Datos</span>
+                <span class="hero-badge"><i class="bi bi-phone-fill"></i> Android &amp; iOS</span>
+                <span class="hero-badge"><i class="bi bi-calendar3"></i> Vigente desde 20 may 2026</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ── Sticky Nav ───────────────────────────────────── -->
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <div class="nav-links" id="nav-links">
+                <a href="#privacidad"><i class="bi bi-shield-lock"></i> <span>Política de Privacidad</span></a>
+                <a href="#terminos"><i class="bi bi-file-earmark-text"></i> <span>Términos y Condiciones</span></a>
+                <a href="#eliminacion"><i class="bi bi-trash3"></i> <span>Eliminación de Datos</span></a>
+                <a href="#contacto"><i class="bi bi-envelope"></i> <span>Contacto</span></a>
+            </div>
+            <div class="lang-toggle">
+                <button class="lang-btn active" onclick="setLang('es', this)">ES</button>
+                <button class="lang-btn" onclick="setLang('en', this)">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="content-wrap">
+
+        <!-- ── Español ──────────────────────────────────── -->
+        <div id="lang-es" class="lang-section visible">
+
+            <!-- ══════════════════════════════════════════════════
+                 SECCIÓN 1 — POLÍTICA DE PRIVACIDAD
+            ═══════════════════════════════════════════════════ -->
+            <section class="policy-section" id="privacidad">
+                <div class="section-header">
+                    <div class="section-icon privacy"><i class="bi bi-shield-lock-fill"></i></div>
+                    <div>
+                        <h2>Política de Privacidad</h2>
+                        <p class="section-date">Última actualización: 20 de mayo de 2026</p>
+                    </div>
+                </div>
+
+                <div class="notice">
+                    <strong><i class="bi bi-info-circle-fill me-1"></i>Resumen rápido:</strong> Sportify Calendar no
+                    requiere registro ni cuenta de usuario. Tus favoritos y preferencias se guardan
+                    <strong>únicamente en tu dispositivo</strong>. Los datos deportivos se obtienen de APIs externas a
+                    través de un backend propio. Sólo los servicios de publicidad y suscripciones de terceros (Google
+                    AdMob y RevenueCat) pueden recopilar datos de uso anónimos según sus propias políticas.
+                </div>
+
+                <h3>1. Responsable del tratamiento</h3>
+                <p>La aplicación <strong>Sportify Calendar</strong> (identificador de paquete:
+                    <code>com.businessproductivitylabs.sportifycalendar</code>) es desarrollada y mantenida por
+                    <strong>Business Productivity Labs</strong>. Si tienes preguntas sobre esta política, puedes
+                    contactarnos en la dirección indicada al final de este documento.
+                </p>
+
+                <h3>2. Datos almacenados localmente</h3>
+                <p>Sportify Calendar almacena tu configuración personal <strong>exclusivamente en tu dispositivo</strong>
+                    mediante <code>AsyncStorage</code>. Nunca enviamos, subimos ni transmitimos tus preferencias
+                    personales a ningún servidor propio.</p>
+                <p>Los datos que se guardan localmente incluyen:</p>
+                <ul>
+                    <li>Equipos, deportes y torneos marcados como favoritos</li>
+                    <li>Preferencias: tema visual (claro / oscuro / automático), idioma y configuración de
+                        notificaciones</li>
+                    <li>Estado del plan: Free o Premium</li>
+                    <li>Configuración de alertas para partidos específicos</li>
+                </ul>
+
+                <div class="notice">
+                    <strong>Tu agenda deportiva es solo tuya.</strong> Tus favoritos y preferencias nunca salen de tu
+                    dispositivo ni son accesibles por Business Productivity Labs.
+                </div>
+
+                <h3>3. Datos obtenidos de APIs deportivas</h3>
+                <p>La información sobre partidos, equipos, torneos y resultados se obtiene a través de
+                    <strong>APIs deportivas externas</strong> (como TheSportsDB o API-Football) mediante un
+                    <strong>backend intermediario propio</strong>. Este backend actúa como proxy para proteger las
+                    claves de acceso y optimizar las consultas; no almacena datos personales de los usuarios.</p>
+                <p>Las consultas al backend no contienen información personal identificable: únicamente se envían los
+                    parámetros de búsqueda (deporte, torneo, equipo) necesarios para recuperar los datos deportivos.</p>
+
+                <p>Los únicos datos que pueden ser recopilados a nivel personal son los tratados por los siguientes
+                    <strong>servicios de terceros</strong> integrados en la aplicación:</p>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Servicio</th>
+                                <th>Finalidad</th>
+                                <th>Datos que puede tratar</th>
+                                <th>Política oficial</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Google AdMob</strong></td>
+                                <td>Mostrar anuncios a usuarios del plan gratuito</td>
+                                <td>ID de publicidad del dispositivo (IDFA / GAID), datos de interacción con anuncios
+                                </td>
+                                <td><a href="https://policies.google.com/privacy" target="_blank"
+                                        rel="noopener">Google Privacy Policy <i class="bi bi-box-arrow-up-right"
+                                            style="font-size:.7em"></i></a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>RevenueCat</strong></td>
+                                <td>Gestionar suscripciones Premium</td>
+                                <td>ID de dispositivo anónimo, historial de compras/suscripciones (sin datos de tarjeta)
+                                </td>
+                                <td><a href="https://www.revenuecat.com/privacy" target="_blank"
+                                        rel="noopener">RevenueCat Privacy Policy <i class="bi bi-box-arrow-up-right"
+                                            style="font-size:.7em"></i></a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Google Play / App Store</strong></td>
+                                <td>Distribución y procesamiento de pagos</td>
+                                <td>Gestionados directamente por Google o Apple en el proceso de compra</td>
+                                <td><a href="https://play.google.com/about/play-terms/" target="_blank"
+                                        rel="noopener">Google Play Terms <i class="bi bi-box-arrow-up-right"
+                                            style="font-size:.7em"></i></a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>4. Notificaciones locales</h3>
+                <p>Si activas las alertas de partidos, la aplicación programa notificaciones locales a través de la
+                    librería <strong>Notifee</strong>. Estas notificaciones se procesan
+                    <strong>íntegramente en tu dispositivo</strong> sin enviar datos a ningún servidor externo. Puedes
+                    desactivarlas en cualquier momento desde la pantalla de Configuración de la app o desde los ajustes
+                    de tu dispositivo.</p>
+
+                <h3>5. Permisos solicitados</h3>
+                <ul>
+                    <li><strong>POST_NOTIFICATIONS</strong> — Para enviar alertas antes de los partidos de tus equipos
+                        favoritos (Android 13+). Opcional.</li>
+                    <li><strong>INTERNET</strong> — Requerido para obtener datos deportivos actualizados, mostrar
+                        anuncios (AdMob) y validar suscripciones (RevenueCat).</li>
+                    <li><strong>RECEIVE_BOOT_COMPLETED</strong> — Para reprogramar alertas de partidos tras reiniciar
+                        el dispositivo. Opcional.</li>
+                </ul>
+
+                <h3>6. Derechos del usuario (GDPR / LGPD)</h3>
+                <ul>
+                    <li><strong>Acceso:</strong> puedes exportar tu configuración local contactándonos en <a
+                            href="mailto:businessproductivitylabs@gmail.com">businessproductivitylabs@gmail.com</a>.
+                    </li>
+                    <li><strong>Rectificación:</strong> puedes modificar tus favoritos y preferencias directamente en
+                        la app en cualquier momento.</li>
+                    <li><strong>Supresión:</strong> ve a <em>Configuración → Limpiar todos los datos</em> para eliminar
+                        toda tu información de forma permanente e irreversible del dispositivo.</li>
+                    <li><strong>Oposición publicitaria:</strong> desactiva los anuncios actualizando al plan Premium o
+                        ajustando los permisos de publicidad en la configuración de tu dispositivo.</li>
+                </ul>
+
+                <h3>7. Seguridad</h3>
+                <p>Como los datos de preferencias residen en tu dispositivo, la seguridad depende principalmente del
+                    bloqueo de pantalla y de las medidas de protección de tu propio teléfono. El backend intermediario
+                    que consulta las APIs deportivas utiliza comunicaciones cifradas (HTTPS) y no almacena datos
+                    personales. Te recomendamos mantener el dispositivo actualizado y usar bloqueo con PIN o biometría.
+                </p>
+
+                <h3>8. Menores de edad</h3>
+                <p>La aplicación no está dirigida a menores de 13 años. No recopilamos intencionalmente información de
+                    menores. Si eres padre o tutor y crees que tu hijo ha proporcionado información, contáctanos para
+                    eliminarla.</p>
+
+                <h3>9. Cambios en esta Política</h3>
+                <p>Si realizamos cambios relevantes, actualizaremos la fecha de vigencia en la parte superior de este
+                    documento. Te recomendamos revisarla periódicamente. Para consultas, escríbenos a
+                    <a href="mailto:businessproductivitylabs@gmail.com">businessproductivitylabs@gmail.com</a>.
+                </p>
+            </section>
+
+            <!-- ══════════════════════════════════════════════════
+                 SECCIÓN 2 — TÉRMINOS Y CONDICIONES
+            ═══════════════════════════════════════════════════ -->
+            <section class="policy-section" id="terminos">
+                <div class="section-header">
+                    <div class="section-icon terms"><i class="bi bi-file-earmark-text-fill"></i></div>
+                    <div>
+                        <h2>Términos y Condiciones</h2>
+                        <p class="section-date">Última actualización: 20 de mayo de 2026</p>
+                    </div>
+                </div>
+
+                <div class="notice">
+                    Al descargar o utilizar <strong>Sportify Calendar</strong>, aceptas los presentes Términos y
+                    Condiciones. Si no estás de acuerdo, por favor desinstala la aplicación.
+                </div>
+
+                <h3>1. Descripción del servicio</h3>
+                <p>Sportify Calendar es una aplicación móvil de agenda deportiva personalizada que permite a los
+                    usuarios seguir el calendario de partidos y eventos de sus equipos y torneos favoritos, recibir
+                    notificaciones personalizadas antes de cada partido y consultar resultados. Los datos deportivos se
+                    actualizan automáticamente a través de APIs externas. Operada por
+                    <strong>Business Productivity Labs</strong>.</p>
+
+                <h3>2. Planes disponibles</h3>
+                <ul>
+                    <li><strong>Plan Free:</strong> acceso al calendario de partidos, favoritos limitados por deporte,
+                        notificaciones básicas e incluye anuncios de AdMob.</li>
+                    <li><strong>Plan Premium:</strong> seguimiento de más deportes y torneos, favoritos ilimitados,
+                        notificaciones avanzadas y personalizadas, integración con el calendario personal del
+                        dispositivo y experiencia sin anuncios.</li>
+                </ul>
+
+                <h3>3. Suscripción Premium</h3>
+                <ul>
+                    <li>Facturación mensual recurrente procesada por Google Play Store o Apple App Store según la
+                        plataforma.</li>
+                    <li><strong>Período de prueba gratuita: 7 días.</strong> No se realiza ningún cobro si cancelas
+                        antes de que finalice el período de prueba.</li>
+                    <li>La suscripción <strong>se renueva automáticamente</strong> salvo que sea cancelada con al menos
+                        24 horas de antelación al fin del período activo.</li>
+                    <li>La política de reembolsos corresponde íntegramente a las condiciones de Google Play o Apple App
+                        Store según la plataforma de compra.</li>
+                </ul>
+
+                <h3>4. Disponibilidad y exactitud de los datos deportivos</h3>
+                <p>Los datos de partidos, resultados, equipos y torneos se obtienen de proveedores externos de datos
+                    deportivos. Business Productivity Labs realiza su mejor esfuerzo para mantener la información
+                    actualizada, pero <strong>no garantiza la exactitud, completitud o disponibilidad en tiempo
+                        real</strong> de dichos datos, los cuales dependen de la disponibilidad de los servicios
+                    externos.</p>
+
+                <h3>5. Uso aceptable</h3>
+                <p>Queda prohibido:</p>
+                <ul>
+                    <li>Realizar ingeniería inversa, descompilar o modificar la aplicación.</li>
+                    <li>Distribuir copias no autorizadas de la app.</li>
+                    <li>Usar la app con fines ilegales o para actividades que dañen a terceros.</li>
+                    <li>Intentar acceder o comprometer el backend intermediario de datos deportivos.</li>
+                </ul>
+
+                <h3>6. Propiedad intelectual</h3>
+                <p>La aplicación Sportify Calendar, su diseño, código fuente e interfaz son propiedad de
+                    <strong>Business Productivity Labs</strong>. Los datos deportivos (logotipos de equipos, nombres de
+                    torneos, etc.) son propiedad de sus respectivos titulares y se muestran exclusivamente con fines
+                    informativos.</p>
+
+                <h3>7. Limitación de responsabilidad</h3>
+                <p>Business Productivity Labs no se responsabiliza por decisiones tomadas basándose en los datos
+                    deportivos proporcionados por la app, ni por la pérdida de datos de preferencias derivada de la
+                    desinstalación o el restablecimiento de fábrica del dispositivo.
+                    <strong>Recomendamos verificar la información en fuentes oficiales para decisiones
+                        importantes.</strong>
+                </p>
+
+                <h3>8. Modificaciones al servicio</h3>
+                <p>Nos reservamos el derecho de modificar, suspender o descontinuar funcionalidades de la app en
+                    cualquier momento, con o sin previo aviso, incluyendo cambios en los proveedores de datos
+                    deportivos.</p>
+
+                <h3>9. Ley aplicable y jurisdicción</h3>
+                <p>Estos Términos se rigen por las leyes de la <strong>República de Colombia</strong>. Cualquier
+                    controversia se someterá a la jurisdicción exclusiva de los tribunales de
+                    <strong>Bogotá D.C.</strong>
+                </p>
+            </section>
+
+            <!-- ══════════════════════════════════════════════════
+                 SECCIÓN 3 — ELIMINACIÓN DE DATOS
+            ═══════════════════════════════════════════════════ -->
+            <section class="policy-section" id="eliminacion">
+                <div class="section-header">
+                    <div class="section-icon deletion"><i class="bi bi-trash3-fill"></i></div>
+                    <div>
+                        <h2>Eliminación de Datos</h2>
+                        <p class="section-date">Aplicación: Sportify Calendar · Business Productivity Labs</p>
+                    </div>
+                </div>
+
+                <h3>Cómo eliminar tus datos</h3>
+                <p>Todas tus preferencias y configuraciones se guardan <strong>exclusivamente en tu dispositivo</strong>.
+                    Para eliminar todos tus datos de forma permanente:</p>
+                <ol>
+                    <li>Abre <strong>Sportify Calendar</strong>.</li>
+                    <li>Ve a <strong>Configuración</strong> (barra de navegación inferior).</li>
+                    <li>Desplázate hasta la sección <strong>Datos</strong>.</li>
+                    <li>Pulsa <strong>"Limpiar todos los datos"</strong> y confirma la acción.</li>
+                </ol>
+                <p>Esta acción es <strong>inmediata e irreversible</strong>. Se eliminan permanentemente todos tus
+                    favoritos, alertas configuradas, preferencias y ajustes del dispositivo.</p>
+
+                <h3>Qué se elimina</h3>
+                <ul>
+                    <li>Equipos, deportes y torneos marcados como favoritos</li>
+                    <li>Alertas y notificaciones configuradas para partidos específicos</li>
+                    <li>Preferencias de la app (tema visual, idioma, configuración de notificaciones)</li>
+                    <li>Caché local del estado Premium (tu compra permanece en Google Play / App Store)</li>
+                </ul>
+
+                <h3>Qué NO se elimina</h3>
+                <ul>
+                    <li><strong>Google AdMob:</strong> datos publicitarios gestionados por Google. Gestiona en <a
+                            href="https://myaccount.google.com/data-and-privacy" target="_blank"
+                            rel="noopener">myaccount.google.com</a>.</li>
+                    <li><strong>RevenueCat / Google Play:</strong> el historial de compras lo conserva Google Play.
+                        Gestiona en <a href="https://play.google.com/store/account/subscriptions" target="_blank"
+                            rel="noopener">Suscripciones de Google Play</a>.</li>
+                </ul>
+            </section>
+
+            <!-- ══════════════════════════════════════════════════
+                 SECCIÓN 4 — CONTACTO
+            ═══════════════════════════════════════════════════ -->
+            <section class="policy-section" id="contacto">
+                <div class="section-header">
+                    <div class="section-icon contact"><i class="bi bi-envelope-fill"></i></div>
+                    <div>
+                        <h2>Contacto</h2>
+                        <p class="section-date">¿Preguntas sobre privacidad, suscripciones o soporte?</p>
+                    </div>
+                </div>
+
+                <p>Si tienes dudas sobre esta Política de Privacidad, los Términos de Uso, necesitas eliminar tus datos
+                    o requieres soporte técnico, puedes contactarnos a través de:</p>
+
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="label">Aplicación</div>
+                        <div class="value">Sportify Calendar</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="label">Desarrollador</div>
+                        <div class="value">Business Productivity Labs</div>
+                    </div>
+                    <div class="contact-item full">
+                        <div class="label">Correo electrónico</div>
+                        <div class="value"><a href="mailto:businessproductivitylabs@gmail.com"><i
+                                    class="bi bi-envelope me-1"></i>businessproductivitylabs@gmail.com</a></div>
+                    </div>
+                    <div class="contact-item full">
+                        <div class="label">Paquete de la app</div>
+                        <div class="value"><code>com.businessproductivitylabs.sportifycalendar</code></div>
+                    </div>
+                    <div class="contact-item full">
+                        <div class="label">Fecha de vigencia</div>
+                        <div class="value">20 de mayo de 2026</div>
+                    </div>
+                </div>
+
+                <p style="margin-top:20px; font-size:.85rem; color:var(--text-muted);">
+                    <i class="bi bi-clock me-1"></i> Intentaremos responder todas las consultas en un plazo máximo de 5
+                    días hábiles.
+                </p>
+            </section>
+
+        </div><!-- /lang-es -->
+
+        <!-- ── English ──────────────────────────────────── -->
+        <div id="lang-en" class="lang-section">
+
+            <!-- ══════════════════════════════════════════════
+                 SECTION 1 — PRIVACY POLICY
+            ═══════════════════════════════════════════════ -->
+            <section class="policy-section" id="privacy">
+                <div class="section-header">
+                    <div class="section-icon privacy"><i class="bi bi-shield-lock-fill"></i></div>
+                    <div>
+                        <h2>Privacy Policy</h2>
+                        <p class="section-date">Last updated: May 20, 2026</p>
+                    </div>
+                </div>
+
+                <div class="notice">
+                    <strong><i class="bi bi-info-circle-fill me-1"></i>Quick summary:</strong> Sportify Calendar does
+                    not require registration or a user account. Your favorites and preferences are saved
+                    <strong>exclusively on your device</strong>. Sports data is retrieved from external APIs through our
+                    own backend. Only third-party advertising and subscription services (Google AdMob and RevenueCat)
+                    may collect anonymous usage data according to their own policies.
+                </div>
+
+                <h3>1. Data controller</h3>
+                <p>The application <strong>Sportify Calendar</strong> (package identifier:
+                    <code>com.businessproductivitylabs.sportifycalendar</code>) is developed and maintained by
+                    <strong>Business Productivity Labs</strong>. If you have questions about this policy, you may
+                    contact us at the address indicated at the end of this document.
+                </p>
+
+                <h3>2. Locally stored data</h3>
+                <p>Sportify Calendar stores your personal settings <strong>exclusively on your device</strong> using
+                    <code>AsyncStorage</code>. We never send, upload, or transmit your personal preferences to any of
+                    our own servers.</p>
+                <p>Data stored locally includes:</p>
+                <ul>
+                    <li>Teams, sports, and tournaments marked as favorites</li>
+                    <li>Preferences: visual theme (light / dark / auto), language, and notification settings</li>
+                    <li>Plan status: Free or Premium</li>
+                    <li>Alert configuration for specific matches</li>
+                </ul>
+
+                <div class="notice">
+                    <strong>Your sports calendar is yours alone.</strong> Your favorites and preferences never leave
+                    your device and are not accessible by Business Productivity Labs.
+                </div>
+
+                <h3>3. Sports API data</h3>
+                <p>Information about matches, teams, tournaments, and results is retrieved through
+                    <strong>external sports APIs</strong> (such as TheSportsDB or API-Football) via our own
+                    <strong>intermediary backend</strong>. This backend acts as a proxy to protect API keys and
+                    optimize queries; it does not store any personal user data.</p>
+                <p>Backend requests do not contain personally identifiable information: only search parameters (sport,
+                    tournament, team) required to retrieve sports data are sent.</p>
+
+                <p>The only personal data that may be collected is handled by the following
+                    <strong>third-party services</strong> integrated in the application:</p>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Service</th>
+                                <th>Purpose</th>
+                                <th>Data it may process</th>
+                                <th>Official policy</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Google AdMob</strong></td>
+                                <td>Display ads to free-plan users</td>
+                                <td>Device advertising ID (IDFA / GAID), ad interaction data</td>
+                                <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google
+                                        Privacy Policy <i class="bi bi-box-arrow-up-right"
+                                            style="font-size:.7em"></i></a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>RevenueCat</strong></td>
+                                <td>Manage Premium subscriptions</td>
+                                <td>Anonymous device ID, purchase/subscription history (no card data)</td>
+                                <td><a href="https://www.revenuecat.com/privacy" target="_blank"
+                                        rel="noopener">RevenueCat Privacy Policy <i class="bi bi-box-arrow-up-right"
+                                            style="font-size:.7em"></i></a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Google Play / App Store</strong></td>
+                                <td>Distribution and payment processing</td>
+                                <td>Managed directly by Google or Apple during the purchase process</td>
+                                <td><a href="https://play.google.com/about/play-terms/" target="_blank"
+                                        rel="noopener">Google Play Terms <i class="bi bi-box-arrow-up-right"
+                                            style="font-size:.7em"></i></a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>4. Local notifications</h3>
+                <p>If you enable match alerts, the app schedules local notifications through the
+                    <strong>Notifee</strong> library. These notifications are processed
+                    <strong>entirely on your device</strong> without sending any data to external servers. You can
+                    disable them at any time from the app's Settings screen or from your device settings.</p>
+
+                <h3>5. Requested permissions</h3>
+                <ul>
+                    <li><strong>POST_NOTIFICATIONS</strong> — To send alerts before matches from your favorite teams
+                        (Android 13+). Optional.</li>
+                    <li><strong>INTERNET</strong> — Required to retrieve updated sports data, display ads (AdMob), and
+                        validate subscriptions (RevenueCat).</li>
+                    <li><strong>RECEIVE_BOOT_COMPLETED</strong> — To reschedule match alerts after device restart.
+                        Optional.</li>
+                </ul>
+
+                <h3>6. User rights (GDPR / LGPD)</h3>
+                <ul>
+                    <li><strong>Access:</strong> you may request an export of your local settings by contacting us at
+                        <a href="mailto:businessproductivitylabs@gmail.com">businessproductivitylabs@gmail.com</a>.
+                    </li>
+                    <li><strong>Rectification:</strong> you can modify your favorites and preferences directly in the
+                        app at any time.</li>
+                    <li><strong>Erasure:</strong> go to <em>Settings → Clear all data</em> to permanently and
+                        irreversibly delete all your information from the device.</li>
+                    <li><strong>Advertising opt-out:</strong> disable ads by upgrading to Premium or by adjusting
+                        advertising permissions in your device settings.</li>
+                </ul>
+
+                <h3>7. Security</h3>
+                <p>Since preference data resides on your device, security depends primarily on your screen lock and
+                    your phone's built-in protections. The intermediary backend that queries sports APIs uses encrypted
+                    communications (HTTPS) and does not store personal data. We recommend keeping your device updated
+                    and enabling PIN or biometric lock.</p>
+
+                <h3>8. Minors</h3>
+                <p>The application is not intended for children under 13. We do not intentionally collect information
+                    from minors. If you are a parent or guardian and believe your child has provided information, please
+                    contact us to have it removed.</p>
+
+                <h3>9. Changes to this Policy</h3>
+                <p>If we make significant changes, we will update the effective date at the top of this document. We
+                    encourage you to review it periodically. For questions, email us at
+                    <a href="mailto:businessproductivitylabs@gmail.com">businessproductivitylabs@gmail.com</a>.
+                </p>
+            </section>
+
+            <!-- ══════════════════════════════════════════════
+                 SECTION 2 — TERMS AND CONDITIONS
+            ═══════════════════════════════════════════════ -->
+            <section class="policy-section" id="terms">
+                <div class="section-header">
+                    <div class="section-icon terms"><i class="bi bi-file-earmark-text-fill"></i></div>
+                    <div>
+                        <h2>Terms and Conditions</h2>
+                        <p class="section-date">Last updated: May 20, 2026</p>
+                    </div>
+                </div>
+
+                <div class="notice">
+                    By downloading or using <strong>Sportify Calendar</strong>, you agree to these Terms and
+                    Conditions. If you do not agree, please uninstall the application.
+                </div>
+
+                <h3>1. Description of service</h3>
+                <p>Sportify Calendar is a personalized sports calendar mobile app that lets users follow match
+                    schedules and events from their favorite teams and tournaments, receive personalized notifications
+                    before each match, and check results. Sports data is updated automatically through external APIs.
+                    Operated by <strong>Business Productivity Labs</strong>.</p>
+
+                <h3>2. Available plans</h3>
+                <ul>
+                    <li><strong>Free plan:</strong> access to match calendar, limited favorites per sport, basic
+                        notifications, includes AdMob ads.</li>
+                    <li><strong>Premium plan:</strong> follow more sports and tournaments, unlimited favorites, advanced
+                        and personalized notifications, integration with the device's personal calendar, and an ad-free
+                        experience.</li>
+                </ul>
+
+                <h3>3. Premium subscription</h3>
+                <ul>
+                    <li>Recurring monthly billing processed by Google Play Store or Apple App Store depending on the
+                        platform.</li>
+                    <li><strong>Free trial period: 7 days.</strong> You will not be charged if you cancel before the
+                        trial period ends.</li>
+                    <li>The subscription <strong>renews automatically</strong> unless cancelled at least 24 hours before
+                        the end of the active period.</li>
+                    <li>Refund policy is governed entirely by the conditions of Google Play or Apple App Store according
+                        to the purchase platform.</li>
+                </ul>
+
+                <h3>4. Availability and accuracy of sports data</h3>
+                <p>Match data, results, teams, and tournaments are sourced from third-party sports data providers.
+                    Business Productivity Labs makes its best effort to keep information up to date, but
+                    <strong>does not guarantee the accuracy, completeness, or real-time availability</strong> of such
+                    data, which depends on the availability of external services.</p>
+
+                <h3>5. Acceptable use</h3>
+                <p>The following are prohibited:</p>
+                <ul>
+                    <li>Reverse engineering, decompiling, or modifying the application.</li>
+                    <li>Distributing unauthorized copies of the app.</li>
+                    <li>Using the app for illegal purposes or activities that harm third parties.</li>
+                    <li>Attempting to access or compromise the sports data intermediary backend.</li>
+                </ul>
+
+                <h3>6. Intellectual property</h3>
+                <p>The Sportify Calendar application, its design, source code, and interface are the property of
+                    <strong>Business Productivity Labs</strong>. Sports data (team logos, tournament names, etc.) are
+                    the property of their respective owners and are displayed solely for informational purposes.</p>
+
+                <h3>7. Limitation of liability</h3>
+                <p>Business Productivity Labs is not responsible for decisions made based on the sports data provided
+                    by the app, nor for the loss of preference data resulting from uninstalling the app or
+                    factory-resetting the device.
+                    <strong>We recommend verifying information through official sources for important decisions.</strong>
+                </p>
+
+                <h3>8. Changes to the service</h3>
+                <p>We reserve the right to modify, suspend, or discontinue app features at any time, with or without
+                    prior notice, including changes to sports data providers.</p>
+
+                <h3>9. Governing law and jurisdiction</h3>
+                <p>These Terms are governed by the laws of the <strong>Republic of Colombia</strong>. Any dispute shall
+                    be subject to the exclusive jurisdiction of the courts of <strong>Bogotá D.C.</strong></p>
+            </section>
+
+            <!-- ══════════════════════════════════════════════
+                 SECTION 3 — DATA DELETION
+            ═══════════════════════════════════════════════ -->
+            <section class="policy-section" id="deletion">
+                <div class="section-header">
+                    <div class="section-icon deletion"><i class="bi bi-trash3-fill"></i></div>
+                    <div>
+                        <h2>Data Deletion</h2>
+                        <p class="section-date">App: Sportify Calendar · Business Productivity Labs</p>
+                    </div>
+                </div>
+
+                <h3>How to delete your data</h3>
+                <p>All your favorites and preferences are stored <strong>exclusively on your device</strong>. To
+                    permanently delete all your data:</p>
+                <ol>
+                    <li>Open <strong>Sportify Calendar</strong>.</li>
+                    <li>Go to <strong>Settings</strong> (bottom navigation bar).</li>
+                    <li>Scroll down to the <strong>Data</strong> section.</li>
+                    <li>Tap <strong>"Clear all data"</strong> and confirm the action.</li>
+                </ol>
+                <p>This action is <strong>immediate and irreversible</strong>. All your favorites, configured alerts,
+                    preferences, and settings are permanently erased from your device.</p>
+
+                <h3>What is deleted</h3>
+                <ul>
+                    <li>Teams, sports, and tournaments marked as favorites</li>
+                    <li>Alerts and notifications configured for specific matches</li>
+                    <li>App preferences (visual theme, language, notification settings)</li>
+                    <li>Premium status cache (local only; your purchase remains in Google Play / App Store)</li>
+                </ul>
+
+                <h3>What is NOT deleted</h3>
+                <ul>
+                    <li><strong>Google AdMob:</strong> advertising data managed by Google. Manage at <a
+                            href="https://myaccount.google.com/data-and-privacy" target="_blank"
+                            rel="noopener">myaccount.google.com</a>.</li>
+                    <li><strong>RevenueCat / Google Play:</strong> purchase history is retained by Google Play. Manage
+                        at <a href="https://play.google.com/store/account/subscriptions" target="_blank"
+                            rel="noopener">Google Play Subscriptions</a>.</li>
+                </ul>
+            </section>
+
+            <!-- ══════════════════════════════════════════════
+                 SECTION 4 — CONTACT
+            ═══════════════════════════════════════════════ -->
+            <section class="policy-section" id="contact">
+                <div class="section-header">
+                    <div class="section-icon contact"><i class="bi bi-envelope-fill"></i></div>
+                    <div>
+                        <h2>Contact</h2>
+                        <p class="section-date">Questions about privacy, subscriptions, or support?</p>
+                    </div>
+                </div>
+
+                <p>If you have questions about this Privacy Policy, the Terms of Use, need to delete your data, or
+                    require technical support, you can reach us at:</p>
+
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="label">Application</div>
+                        <div class="value">Sportify Calendar</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="label">Developer</div>
+                        <div class="value">Business Productivity Labs</div>
+                    </div>
+                    <div class="contact-item full">
+                        <div class="label">Email address</div>
+                        <div class="value"><a href="mailto:businessproductivitylabs@gmail.com"><i
+                                    class="bi bi-envelope me-1"></i>businessproductivitylabs@gmail.com</a></div>
+                    </div>
+                    <div class="contact-item full">
+                        <div class="label">App package</div>
+                        <div class="value"><code>com.businessproductivitylabs.sportifycalendar</code></div>
+                    </div>
+                    <div class="contact-item full">
+                        <div class="label">Effective date</div>
+                        <div class="value">May 20, 2026</div>
+                    </div>
+                </div>
+
+                <p style="margin-top:20px; font-size:.85rem; color:var(--text-muted);">
+                    <i class="bi bi-clock me-1"></i> We will try to respond to all inquiries within a maximum of 5
+                    business days.
+                </p>
+            </section>
+
+        </div><!-- /lang-en -->
+
+    </div><!-- /content-wrap -->
+
+    <!-- ── Footer ───────────────────────────────────────── -->
+    <footer>
+        <img src="LogoEmpresa.png" alt="Business Productivity Labs" class="footer-logo">
+        <strong>© 2026 Sportify Calendar</strong> — Business Productivity Labs. Todos los derechos reservados.
+        <div class="footer-links">
+            <a href="#privacidad"><i class="bi bi-shield-lock"></i> Política de Privacidad</a>
+            <a href="#terminos"><i class="bi bi-file-earmark-text"></i> Términos y Condiciones</a>
+            <a href="#eliminacion"><i class="bi bi-trash3"></i> Eliminación de Datos</a>
+            <a href="#contacto"><i class="bi bi-envelope"></i> Contacto</a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        var navCfg = {
+            es: [
+                { href: '#privacidad', text: 'Política de Privacidad' },
+                { href: '#terminos', text: 'Términos y Condiciones' },
+                { href: '#eliminacion', text: 'Eliminación de Datos' },
+                { href: '#contacto', text: 'Contacto' }
+            ],
+            en: [
+                { href: '#privacy', text: 'Privacy Policy' },
+                { href: '#terms', text: 'Terms & Conditions' },
+                { href: '#deletion', text: 'Data Deletion' },
+                { href: '#contact', text: 'Contact' }
+            ]
+        };
+
+        function setLang(lang, btn) {
+            document.querySelectorAll('.lang-section').forEach(function (el) {
+                el.classList.remove('visible');
+            });
+            document.querySelectorAll('.lang-btn').forEach(function (b) {
+                b.classList.remove('active');
+            });
+            document.getElementById('lang-' + lang).classList.add('visible');
+            btn.classList.add('active');
+
+            var links = document.querySelectorAll('#nav-links a');
+            navCfg[lang].forEach(function (item, i) {
+                links[i].href = item.href;
+                links[i].querySelector('span').textContent = item.text;
+            });
+        }
+    </script>
+
+</body>
+</html>
